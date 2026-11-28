@@ -5,10 +5,10 @@ import 'package:red_owl/config/shared.dart' show GameColors, HistoryColors;
 ///
 /// Registers [GameColors] and [HistoryColors] theme extensions so that game
 /// widgets can look up the correct tile and history row colors without
-/// hard-coding them. The seed color is [Colors.red] to match the app icon.
+/// hard-coding them. The seed color is indigo to match the app icon.
 final lightTheme = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: Colors.red,
+    seedColor: const Color(0xFF6554C0),
     brightness: Brightness.light,
   ),
   brightness: Brightness.light,
@@ -36,7 +36,7 @@ final lightTheme = ThemeData(
 /// legible in low-light environments.
 final darkTheme = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: Colors.red,
+    seedColor: const Color(0xFF6554C0),
     brightness: Brightness.dark,
   ),
   brightness: Brightness.dark,
@@ -66,7 +66,7 @@ final darkTheme = ThemeData(
 /// the "not in word" grey are also darkened to raise overall contrast.
 final lightThemeHighContrast = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: Colors.red,
+    seedColor: const Color(0xFF6554C0),
     brightness: Brightness.light,
   ),
   brightness: Brightness.light,
@@ -96,7 +96,7 @@ final lightThemeHighContrast = ThemeData(
 /// dark background.
 final darkThemeHighContrast = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: Colors.red,
+    seedColor: const Color(0xFF6554C0),
     brightness: Brightness.dark,
   ),
   brightness: Brightness.dark,

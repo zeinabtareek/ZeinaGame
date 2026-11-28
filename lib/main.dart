@@ -146,7 +146,7 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
         systemReduceMotion ? motionSpeedReduced : motionSpeedCode);
 
     return MaterialApp(
-      title: 'Red Owl',
+      title: 'ZeinaGame',
       // Pick the standard or color-blind/high-contrast palette for each
       // brightness, then let themeMode choose between light and dark.
       theme: isColorBlindMode ? lightThemeHighContrast : lightTheme,
@@ -164,7 +164,7 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
           child: child!,
         );
       },
-      home: const HomePage(title: 'Red Owl'),
+      home: const HomePage(title: 'ZeinaGame'),
       // null = follow the device language; a Locale forces the chosen language.
       locale: ref.watch(localeProvider),
       localizationsDelegates: AppLocalizations.localizationsDelegates,

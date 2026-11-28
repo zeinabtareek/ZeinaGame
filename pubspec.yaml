@@ -1,5 +1,5 @@
 name: red_owl
-description: "An offline-first Wordle clone with custom word lists, stats tracking and light/dark themes."
+description: "ZeinaGame — an offline daily word puzzle and practice game."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -129,13 +129,13 @@ flutter_launcher_icons:
   remove_alpha_ios: true
   image_path: "assets/icon.png"
 
-  adaptive_icon_background: "#e8e8e8" # or image
+  adaptive_icon_background: "#30245c" # or image
   adaptive_icon_foreground: "assets/icon.png"
 
   web:
     generate: true
-    background_color: "#0175C2"
-    theme_color: "#0F75FA"
+    background_color: "#30245c"
+    theme_color: "#30245c"
   windows:
     generate: true
     icon_size: 48 # min:48, max:256, default: 48
@@ -143,7 +143,7 @@ flutter_launcher_icons:
 
 flutter_native_splash:
   web: true
-  color: "#ea8e8e"
+  color: "#30245c"
   android_12:
     # Splash screen background color.
-    color: "#ea8e8e"
+    color: "#30245c"

@@ -1,4 +1,4 @@
-package dev.moofy.red_owl
+package com.zeinagame.wordpuzzle
 
 import io.flutter.embedding.android.FlutterActivity
 
